@@ -1,0 +1,9 @@
+{
+  "name": "member5-meetings-announcements",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite --host"},
+  "dependencies": {"react": "^19.0.0", "react-dom": "^19.0.0"},
+  "devDependencies": {"@vitejs/plugin-react": "^4.4.1", "vite": "^6.3.5"}
+}
