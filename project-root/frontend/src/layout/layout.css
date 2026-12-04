@@ -1,0 +1,86 @@
+.layout { display: flex; min-height: 100vh; }
+
+/* ---------- Sidebar ---------- */
+.sidebar {
+  width: var(--sidebar-w);
+  background: #111827;
+  color: #fff;
+  position: fixed;
+  top: 0; bottom: 0; left: 0;
+  display: flex;
+  flex-direction: column;
+  z-index: 30;
+  transition: transform 0.25s ease;
+}
+.sidebar-brand {
+  height: var(--navbar-h);
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  border-bottom: 1px solid #1f2937;
+}
+.sidebar-nav { padding: 14px 10px; display: flex; flex-direction: column; gap: 4px; }
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 8px;
+  color: #d1d5db;
+  font-size: 0.95rem;
+}
+.sidebar-link:hover { background: #1f2937; color: #fff; }
+.sidebar-link-active { background: var(--primary); color: #fff; }
+.sidebar-icon { font-size: 1.1rem; }
+.sidebar-overlay {
+  display: none;
+  position: fixed; inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 20;
+}
+
+/* ---------- Main area ---------- */
+.layout-main { flex: 1; margin-left: var(--sidebar-w); min-width: 0; }
+.layout-content { padding: 24px; }
+
+/* ---------- Navbar ---------- */
+.navbar {
+  height: var(--navbar-h);
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.navbar-left, .navbar-right { display: flex; align-items: center; gap: 14px; }
+.navbar-title { font-size: 1.15rem; }
+.navbar-toggle {
+  display: none;
+  background: none; border: none;
+  font-size: 1.5rem; cursor: pointer;
+}
+.navbar-user { color: var(--muted); font-size: 0.9rem; }
+.navbar-avatar {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.8rem; font-weight: 600;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 768px) {
+  .sidebar { transform: translateX(-100%); }
+  .sidebar-open { transform: translateX(0); }
+  .sidebar-overlay { display: block; }
+  .layout-main { margin-left: 0; }
+  .navbar-toggle { display: block; }
+  .navbar-user { display: none; }
+}

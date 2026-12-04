@@ -1,0 +1,6 @@
+-- Optional: test data so the dashboard shows non-zero counts.
+-- Run AFTER "python manage.py migrate", and replace the table and
+-- column names with the real ones from each member's models.py.
+--
+-- USE project_db;
+-- INSERT INTO module2_yourmodel (name) VALUES ('Sample 1'), ('Sample 2');

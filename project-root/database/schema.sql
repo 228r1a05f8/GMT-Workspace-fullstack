@@ -1,0 +1,5 @@
+-- Optional: full table export / diagram of the final database.
+-- Tables are created automatically by Django migrations
+-- (python manage.py migrate), so this file is only for documentation.
+-- After all modules are merged, you can export the real schema with:
+--   mysqldump -u project_user -p --no-data project_db > database/schema.sql
